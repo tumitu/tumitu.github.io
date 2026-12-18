@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>涂敏怡 Ming-Yi Tu（Tumi）｜致理科技大學資訊管理系</title>
+<meta name="description" content="涂敏怡，致理科技大學資訊管理系助理教授。研究數位行銷、文字探勘、開源軟體商業模式與服務主導邏輯。">
+<meta property="og:title" content="涂敏怡 Ming-Yi Tu（Tumi）｜致理科技大學資訊管理系">
+<meta property="og:description" content="涂敏怡，致理科技大學資訊管理系助理教授。研究數位行銷、文字探勘、開源軟體商業模式與服務主導邏輯。">
+<meta property="og:type" content="profile">
+<link rel="alternate" hreflang="zh-Hant" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f6f1e7;
+    --paper-2:#efe7d6;
+    --ink:#1f1c18;
+    --ink-soft:#5a534a;
+    --rule:#d9cdb6;
+    --accent:#c2410c;
+    --accent-soft:#fbe3d4;
+    --margin:#2f5d50;
+    --serif:"Noto Serif TC","Songti TC",serif;
+    --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    --mono:"JetBrains Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--sans);font-size:17px;line-height:1.85;
+    background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,rgba(47,93,80,.07) 31px,rgba(47,93,80,.07) 32px);
+  }
+  a{color:inherit}
+  .wrap{max-width:980px;margin:0 auto;padding:0 28px}
+  header.top{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:22px 0;border-bottom:1px solid var(--rule);
+  }
+  .brand{font-family:var(--mono);font-size:14px;letter-spacing:.04em;text-decoration:none;color:var(--ink-soft)}
+  .brand b{color:var(--ink)}
+  nav.top a{
+    font-size:14px;text-decoration:none;margin-left:20px;color:var(--ink-soft);
+  }
+  nav.top a:hover{color:var(--accent)}
+  nav.top a.lang{
+    border:1px solid var(--ink);padding:3px 12px;border-radius:999px;color:var(--ink);font-family:var(--mono);
+  }
+  nav.top a.lang:hover{background:var(--ink);color:var(--paper)}
+
+  .hero{display:grid;grid-template-columns:1fr 240px;gap:48px;padding:84px 0 72px;position:relative}
+  .hero:before{
+    content:"";position:absolute;left:-28px;top:0;bottom:0;width:2px;background:var(--accent);opacity:.55;
+  }
+  .kicker{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.12em;margin:0 0 18px}
+  h1{
+    font-family:var(--serif);font-weight:900;font-size:clamp(40px,6.4vw,72px);line-height:1.15;margin:0 0 28px;letter-spacing:.01em;
+  }
+  h1 .hl{background:linear-gradient(transparent 62%,var(--accent-soft) 62%)}
+  .lede{font-size:19px;max-width:34em;margin:0}
+  .aside{
+    align-self:end;font-family:var(--serif);color:var(--margin);font-size:15px;line-height:1.75;
+    border-left:1px dashed var(--margin);padding-left:18px;
+  }
+  .aside .paren{font-size:30px;line-height:1;display:block;margin-bottom:6px}
+  .cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:15px;font-weight:500;
+    padding:10px 20px;border-radius:999px;border:1.5px solid var(--ink);transition:.15s;
+  }
+  .btn.primary{background:var(--ink);color:var(--paper)}
+  .btn.primary:hover{background:var(--accent);border-color:var(--accent)}
+  .btn:not(.primary):hover{background:var(--paper-2)}
+
+  section{padding:64px 0;border-top:1px solid var(--rule)}
+  .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:34px}
+  .sec-num{font-family:var(--mono);font-size:13px;color:var(--accent)}
+  h2{font-family:var(--serif);font-weight:700;font-size:30px;margin:0}
+  .sec-note{margin-left:auto;font-family:var(--serif);font-size:14px;color:var(--margin)}
+
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .pillar{
+    background:#fffdf8;border:1px solid var(--rule);border-radius:4px;padding:26px 24px 22px;position:relative;
+    box-shadow:3px 3px 0 var(--paper-2);
+  }
+  .pillar .tag{
+    font-family:var(--mono);font-size:12px;color:var(--accent);background:var(--accent-soft);
+    padding:2px 8px;border-radius:3px;display:inline-block;margin-bottom:14px;
+  }
+  .pillar h3{font-family:var(--serif);font-size:21px;margin:0 0 10px}
+  .pillar p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.8}
+
+  .notes{list-style:none;margin:0;padding:0}
+  .notes li{border-bottom:1px solid var(--rule)}
+  .notes a{
+    display:grid;grid-template-columns:110px 1fr auto;gap:24px;align-items:baseline;
+    padding:22px 4px;text-decoration:none;transition:.15s;
+  }
+  .notes a:hover{background:rgba(194,65,12,.05)}
+  .notes .date{font-family:var(--mono);font-size:13px;color:var(--ink-soft)}
+  .notes .title{font-family:var(--serif);font-size:20px;font-weight:700;display:block}
+  .notes .sum{font-size:15px;color:var(--ink-soft);display:block;margin-top:4px}
+  .notes .series{font-family:var(--mono);font-size:12px;color:var(--margin);white-space:nowrap}
+
+  .courses{display:flex;flex-wrap:wrap;gap:12px;margin:0;padding:0;list-style:none}
+  .courses li{
+    font-family:var(--serif);font-size:17px;padding:10px 18px;border:1px solid var(--ink);border-radius:3px;background:#fffdf8;
+  }
+  .teach-note{margin-top:22px;color:var(--ink-soft);font-size:15.5px;max-width:40em}
+
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .card{
+    display:block;text-decoration:none;border:1.5px solid var(--ink);border-radius:4px;padding:24px 26px;background:#fffdf8;transition:.15s;
+  }
+  .card:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+  .card .plat{font-family:var(--mono);font-size:13px;color:var(--accent)}
+  .card .handle{font-family:var(--serif);font-size:22px;font-weight:700;display:block;margin:6px 0 4px}
+  .card .desc{font-size:15px;color:var(--ink-soft)}
+
+  footer{padding:40px 0 60px;border-top:1px solid var(--rule);font-size:13px;color:var(--ink-soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono)}
+
+  @media (max-width:760px){
+    body{font-size:16px}
+    .hero{grid-template-columns:1fr;gap:28px;padding:56px 0 48px}
+    .hero:before{left:-14px}
+    .wrap{padding:0 20px}
+    .pillars,.contact{grid-template-columns:1fr}
+    .notes a{grid-template-columns:1fr;gap:4px}
+    .sec-head{flex-wrap:wrap}
+    .sec-note{margin-left:0;width:100%}
+    nav.top a:not(.lang){display:none}
+  }
+
+  .photo{position:relative;width:100%;aspect-ratio:4/5;border:1.5px solid var(--ink);border-radius:4px;background:var(--paper-2);box-shadow:6px 6px 0 var(--accent-soft);overflow:hidden;margin-bottom:18px}
+  .photo .initials{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:64px;font-weight:900;color:var(--margin)}
+  .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+  .hero-side{align-self:end}
+  .contact.three{grid-template-columns:repeat(3,1fr)}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:0;padding:0;list-style:none}
+  .facts li{border-top:2px solid var(--ink);padding-top:14px}
+  .facts .k{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.08em;display:block;margin-bottom:6px}
+  .facts .v{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.5;display:block}
+  .facts .s{font-size:14.5px;color:var(--ink-soft);display:block;margin-top:4px}
+  .notes .row{display:grid;grid-template-columns:150px 1fr auto;gap:24px;align-items:baseline;padding:20px 4px}
+  .plain{color:var(--ink-soft);font-size:15.5px;margin:22px 0 0;max-width:44em}
+  .plain a{color:var(--accent)}
+  @media (max-width:760px){
+    .contact.three,.facts{grid-template-columns:1fr}
+    .notes .row{grid-template-columns:1fr;gap:4px}
+    .photo{max-width:220px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="#"><b>涂敏怡</b> / Ming-Yi Tu</a>
+    <nav class="top">
+      <a href="#about">關於</a>
+      <a href="#research">研究</a>
+      <a href="#teaching">教學</a>
+      <a href="#experience">經歷</a>
+      <a href="#contact">聯絡</a>
+      <a class="lang" href="en.html" hreflang="en" lang="en">EN</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p class="kicker">致理科技大學資訊管理系 助理教授</p>
+      <h1>涂敏怡<br><span class="hl">Tumi</span></h1>
+      <p class="lede">研究數位行銷、文字探勘與開源軟體商業模式；在資管系教電商行銷，下課後在開源社群當志工。</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:tumi729@gmail.com">寫信給我 →</a>
+        <a class="btn" href="https://www.linkedin.com/in/tumi729" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="photo">
+        <span class="initials">Tumi</span>
+        <img src="photo.jpg" alt="涂敏怡" onerror="this.remove()">
+      </div>
+      <p class="aside">做過編輯、當過品牌研究員，最後回到教室。還是對新媒體、數據洞察一樣有熱情。</p>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>研究與教學輪廓</h2>
+    </div>
+    <p class="lede">涂敏怡目前為<a href="https://im100.chihlee.edu.tw/p/404-1037-103494.php" target="_blank" rel="noopener">致理科技大學資訊管理系</a>助理教授，研究專長為數位行銷、文字探勘、開源軟體商業模式、服務主導邏輯（S-D Logic）與 AI 系統應用。進入學界前，曾在平面與網路媒體、品牌顧問公司累積多年實務經驗；進入學界後，持續把新媒體數據分析帶進教學、研究與產學合作，回應快速變化的數位生活與產業競爭。</p>
+  </section>
+
+  <section id="research">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>研究領域</h2>
+      <span class="sec-note">（以 TSSCI／SSCI 期刊為發表目標）</span>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <span class="tag">#數位行銷</span>
+        <h3>數位行銷與電商數據分析</h3>
+        <p>用文字探勘與數據分析，觀察消費者、品牌與平台之間的互動。</p>
+      </article>
+      <article class="pillar">
+        <span class="tag">#開源軟體</span>
+        <h3>開源軟體商業模式</h3>
+        <p>從服務主導邏輯（S-D Logic）的角度，理解開源社群與企業如何共創價值。</p>
+      </article>
+      <article class="pillar">
+        <span class="tag">#AI與XR</span>
+        <h3>AI 系統應用與 XR 互動體驗</h3>
+        <p>AI 工具與 XR 互動體驗在行銷與教學現場的應用。</p>
+      </article>
+    </div>
+    <p class="plain">著作清單整理中，已刊登論文請見<a href="https://im100.chihlee.edu.tw/p/404-1037-103494.php" target="_blank" rel="noopener">學校教師頁</a>。</p>
+  </section>
+
+  <section id="teaching">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>教學</h2>
+      <span class="sec-note">（教學資歷第 7 年）</span>
+    </div>
+    <ul class="courses">
+      <li>網路整合行銷</li>
+      <li>社群媒體經營</li>
+      <li>文字探勘與行銷應用</li>
+      <li>行銷管理</li>
+      <li>第三方支付</li>
+      <li>元宇宙技術應用與商業模式</li>
+    </ul>
+    <p class="teach-note">同時指導大專生專題與國科會大專生研究計畫。</p>
+  </section>
+
+  <section id="service">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>計畫與服務</h2>
+    </div>
+    <ul class="notes">
+      <li><div class="row">
+          <span class="date">2025.07–2026.08</span>
+          <span><span class="title">勞動部就業學程　計畫主持人</span><span class="sum">數位行銷與數據分析人才培育實務學程</span></span>
+          <span class="series">產學</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date">現任</span>
+          <span><span class="title">致理科技大學內部稽核小組　召集人</span></span>
+          <span class="series">校務</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date">2019–</span>
+          <span><span class="title">PyCon Taiwan　志工</span><span class="sum">歷任註冊組、行銷組、議程組，協助社群平台廣告投放</span></span>
+          <span class="series">社群</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date"></span>
+          <span><span class="title">COSCUP　籌備協助</span></span>
+          <span class="series">社群</span>
+        </div></li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>經歷</h2>
+    </div>
+    <ul class="notes">
+      <li><div class="row">
+          <span class="date">2023.08–</span>
+          <span><span class="title">致理科技大學資訊管理系　助理教授</span></span>
+          <span class="series">現職</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date">2019.08–2023.07</span>
+          <span><span class="title">德明財經科技大學行銷管理系　助理教授</span></span>
+          <span class="series">教職</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date">2018.12–2019.07</span>
+          <span><span class="title">國立臺灣大學化學系　科技部計畫博士後研究員</span></span>
+          <span class="series">研究</span>
+        </div></li>
+    </ul>
+    <p class="plain">業界經歷：新創公司執行長特助、品牌顧問公司研究部經理暨資深研究員、DIGITIMES 企業 IT 週報研究編輯、中央研究院資訊科學研究所與計算中心計畫助理、網站電子報行銷企劃。</p>
+  </section>
+
+  <section id="education">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2>學歷</h2>
+    </div>
+    <ul class="facts">
+      <li><span class="k">PhD</span><span class="v">世新大學</span><span class="s">傳播博士</span></li>
+      <li><span class="k">MA</span><span class="v">元智大學</span><span class="s">資訊傳播學系 碩士</span></li>
+      <li><span class="k">BA</span><span class="v">國立政治大學</span><span class="s">新聞學系 學士</span></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head">
+      <span class="sec-num">07</span>
+      <h2>聯絡</h2>
+    </div>
+    <div class="contact three">
+      <a class="card" href="mailto:tumi729@gmail.com">
+        <span class="plat">EMAIL</span>
+        <span class="handle">tumi729@gmail.com</span>
+        <span class="desc">演講、產學合作、研究交流。</span>
+      </a>
+      <a class="card" href="https://www.linkedin.com/in/tumi729" target="_blank" rel="noopener">
+        <span class="plat">LINKEDIN</span>
+        <span class="handle">in/tumi729</span>
+        <span class="desc">完整經歷。</span>
+      </a>
+      <a class="card" href="https://www.threads.com/@tumiobserves" target="_blank" rel="noopener">
+        <span class="plat">WRITING</span>
+        <span class="handle">傳播腦的數位筆記</span>
+        <span class="desc">用傳播腦拆數位現象、行銷和 AI 工具的筆記。</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 涂敏怡 Ming-Yi Tu</span>
+    <a href="en.html" hreflang="en">Read in English →</a>
+  </footer>
+
+</div>
+</body>
+</html>

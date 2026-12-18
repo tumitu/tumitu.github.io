@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ming-Yi Tu (Tumi)｜Chihlee University of Technology</title>
+<meta name="description" content="Ming-Yi Tu is an Assistant Professor of Information Management at Chihlee University of Technology, researching digital marketing, text mining, open-source business models and service-dominant logic.">
+<meta property="og:title" content="Ming-Yi Tu (Tumi)｜Chihlee University of Technology">
+<meta property="og:description" content="Ming-Yi Tu is an Assistant Professor of Information Management at Chihlee University of Technology, researching digital marketing, text mining, open-source business models and service-dominant logic.">
+<meta property="og:type" content="profile">
+<link rel="alternate" hreflang="zh-Hant" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f6f1e7;
+    --paper-2:#efe7d6;
+    --ink:#1f1c18;
+    --ink-soft:#5a534a;
+    --rule:#d9cdb6;
+    --accent:#c2410c;
+    --accent-soft:#fbe3d4;
+    --margin:#2f5d50;
+    --serif:"Fraunces","Noto Serif TC",Georgia,serif;
+    --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+    --mono:"JetBrains Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--sans);font-size:17px;line-height:1.85;
+    background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,rgba(47,93,80,.07) 31px,rgba(47,93,80,.07) 32px);
+  }
+  a{color:inherit}
+  .wrap{max-width:980px;margin:0 auto;padding:0 28px}
+  header.top{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:22px 0;border-bottom:1px solid var(--rule);
+  }
+  .brand{font-family:var(--mono);font-size:14px;letter-spacing:.04em;text-decoration:none;color:var(--ink-soft)}
+  .brand b{color:var(--ink)}
+  nav.top a{
+    font-size:14px;text-decoration:none;margin-left:20px;color:var(--ink-soft);
+  }
+  nav.top a:hover{color:var(--accent)}
+  nav.top a.lang{
+    border:1px solid var(--ink);padding:3px 12px;border-radius:999px;color:var(--ink);font-family:var(--mono);
+  }
+  nav.top a.lang:hover{background:var(--ink);color:var(--paper)}
+
+  .hero{display:grid;grid-template-columns:1fr 240px;gap:48px;padding:84px 0 72px;position:relative}
+  .hero:before{
+    content:"";position:absolute;left:-28px;top:0;bottom:0;width:2px;background:var(--accent);opacity:.55;
+  }
+  .kicker{font-family:var(--mono);font-size:13px;color:var(--accent);letter-spacing:.12em;margin:0 0 18px}
+  h1{
+    font-family:var(--serif);font-weight:900;font-size:clamp(40px,6.4vw,72px);line-height:1.15;margin:0 0 28px;letter-spacing:.01em;
+  }
+  h1 .hl{background:linear-gradient(transparent 62%,var(--accent-soft) 62%)}
+  .lede{font-size:19px;max-width:34em;margin:0}
+  .aside{
+    align-self:end;font-family:var(--serif);color:var(--margin);font-size:15px;line-height:1.75;
+    border-left:1px dashed var(--margin);padding-left:18px;
+  }
+  .aside .paren{font-size:30px;line-height:1;display:block;margin-bottom:6px}
+  .cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:15px;font-weight:500;
+    padding:10px 20px;border-radius:999px;border:1.5px solid var(--ink);transition:.15s;
+  }
+  .btn.primary{background:var(--ink);color:var(--paper)}
+  .btn.primary:hover{background:var(--accent);border-color:var(--accent)}
+  .btn:not(.primary):hover{background:var(--paper-2)}
+
+  section{padding:64px 0;border-top:1px solid var(--rule)}
+  .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:34px}
+  .sec-num{font-family:var(--mono);font-size:13px;color:var(--accent)}
+  h2{font-family:var(--serif);font-weight:700;font-size:30px;margin:0}
+  .sec-note{margin-left:auto;font-family:var(--serif);font-size:14px;color:var(--margin)}
+
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .pillar{
+    background:#fffdf8;border:1px solid var(--rule);border-radius:4px;padding:26px 24px 22px;position:relative;
+    box-shadow:3px 3px 0 var(--paper-2);
+  }
+  .pillar .tag{
+    font-family:var(--mono);font-size:12px;color:var(--accent);background:var(--accent-soft);
+    padding:2px 8px;border-radius:3px;display:inline-block;margin-bottom:14px;
+  }
+  .pillar h3{font-family:var(--serif);font-size:21px;margin:0 0 10px}
+  .pillar p{margin:0;color:var(--ink-soft);font-size:15.5px;line-height:1.8}
+
+  .notes{list-style:none;margin:0;padding:0}
+  .notes li{border-bottom:1px solid var(--rule)}
+  .notes a{
+    display:grid;grid-template-columns:110px 1fr auto;gap:24px;align-items:baseline;
+    padding:22px 4px;text-decoration:none;transition:.15s;
+  }
+  .notes a:hover{background:rgba(194,65,12,.05)}
+  .notes .date{font-family:var(--mono);font-size:13px;color:var(--ink-soft)}
+  .notes .title{font-family:var(--serif);font-size:20px;font-weight:700;display:block}
+  .notes .sum{font-size:15px;color:var(--ink-soft);display:block;margin-top:4px}
+  .notes .series{font-family:var(--mono);font-size:12px;color:var(--margin);white-space:nowrap}
+
+  .courses{display:flex;flex-wrap:wrap;gap:12px;margin:0;padding:0;list-style:none}
+  .courses li{
+    font-family:var(--serif);font-size:17px;padding:10px 18px;border:1px solid var(--ink);border-radius:3px;background:#fffdf8;
+  }
+  .teach-note{margin-top:22px;color:var(--ink-soft);font-size:15.5px;max-width:40em}
+
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .card{
+    display:block;text-decoration:none;border:1.5px solid var(--ink);border-radius:4px;padding:24px 26px;background:#fffdf8;transition:.15s;
+  }
+  .card:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+  .card .plat{font-family:var(--mono);font-size:13px;color:var(--accent)}
+  .card .handle{font-family:var(--serif);font-size:22px;font-weight:700;display:block;margin:6px 0 4px}
+  .card .desc{font-size:15px;color:var(--ink-soft)}
+
+  footer{padding:40px 0 60px;border-top:1px solid var(--rule);font-size:13px;color:var(--ink-soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono)}
+
+  @media (max-width:760px){
+    body{font-size:16px}
+    .hero{grid-template-columns:1fr;gap:28px;padding:56px 0 48px}
+    .hero:before{left:-14px}
+    .wrap{padding:0 20px}
+    .pillars,.contact{grid-template-columns:1fr}
+    .notes a{grid-template-columns:1fr;gap:4px}
+    .sec-head{flex-wrap:wrap}
+    .sec-note{margin-left:0;width:100%}
+    nav.top a:not(.lang){display:none}
+  }
+
+  .photo{position:relative;width:100%;aspect-ratio:4/5;border:1.5px solid var(--ink);border-radius:4px;background:var(--paper-2);box-shadow:6px 6px 0 var(--accent-soft);overflow:hidden;margin-bottom:18px}
+  .photo .initials{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:64px;font-weight:900;color:var(--margin)}
+  .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+  .hero-side{align-self:end}
+  .contact.three{grid-template-columns:repeat(3,1fr)}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:0;padding:0;list-style:none}
+  .facts li{border-top:2px solid var(--ink);padding-top:14px}
+  .facts .k{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.08em;display:block;margin-bottom:6px}
+  .facts .v{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.5;display:block}
+  .facts .s{font-size:14.5px;color:var(--ink-soft);display:block;margin-top:4px}
+  .notes .row{display:grid;grid-template-columns:150px 1fr auto;gap:24px;align-items:baseline;padding:20px 4px}
+  .plain{color:var(--ink-soft);font-size:15.5px;margin:22px 0 0;max-width:44em}
+  .plain a{color:var(--accent)}
+  @media (max-width:760px){
+    .contact.three,.facts{grid-template-columns:1fr}
+    .notes .row{grid-template-columns:1fr;gap:4px}
+    .photo{max-width:220px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="#"><b>Ming-Yi Tu</b> / 涂敏怡</a>
+    <nav class="top">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <a class="lang" href="index.html" hreflang="zh-Hant" lang="zh-Hant">中文</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <p class="kicker">ASSISTANT PROFESSOR · INFORMATION MANAGEMENT · CHIHLEE UNIVERSITY OF TECHNOLOGY</p>
+      <h1>Ming-Yi Tu<br><span class="hl">(Tumi)</span></h1>
+      <p class="lede">I study digital marketing, text mining and open-source business models. I teach e-commerce marketing in an information management department, and volunteer in open-source communities after class.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:tumi729@gmail.com">Email me →</a>
+        <a class="btn" href="https://www.linkedin.com/in/tumi729" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="photo">
+        <span class="initials">Tumi</span>
+        <img src="photo.jpg" alt="Ming-Yi Tu" onerror="this.remove()">
+      </div>
+      <p class="aside">Editor, then brand researcher, then the classroom. New media and what data can reveal still fascinate me.</p>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>Profile</h2>
+    </div>
+    <p class="lede">Ming-Yi Tu is an Assistant Professor in the <a href="https://im100.chihlee.edu.tw/p/404-1037-103494.php" target="_blank" rel="noopener">Department of Information Management, Chihlee University of Technology</a>, Taiwan. Her research covers digital marketing, text mining, open-source software business models, service-dominant logic (S-D Logic) and applied AI systems. Before academia she spent years in print and online media and at a brand consultancy, and she now brings new-media data analysis into her teaching, research and industry collaboration.</p>
+  </section>
+
+  <section id="research">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>Research</h2>
+      <span class="sec-note">(targeting TSSCI / SSCI journals)</span>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <span class="tag">#DigitalMarketing</span>
+        <h3>Digital marketing &amp; e-commerce analytics</h3>
+        <p>Text mining and data analysis of how consumers, brands and platforms interact.</p>
+      </article>
+      <article class="pillar">
+        <span class="tag">#OpenSource</span>
+        <h3>Open-source business models</h3>
+        <p>How open-source communities and firms co-create value, seen through service-dominant logic.</p>
+      </article>
+      <article class="pillar">
+        <span class="tag">#AI_XR</span>
+        <h3>Applied AI &amp; XR experiences</h3>
+        <p>AI tools and XR interactive experiences in marketing and in the classroom.</p>
+      </article>
+    </div>
+    <p class="plain">A publication list is in progress. Published work is listed on my <a href="https://im100.chihlee.edu.tw/p/404-1037-103494.php" target="_blank" rel="noopener">faculty page</a> (in Chinese).</p>
+  </section>
+
+  <section id="teaching">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>Teaching</h2>
+      <span class="sec-note">(7th year of teaching)</span>
+    </div>
+    <ul class="courses">
+      <li>Integrated Internet Marketing</li>
+      <li>Social Media Management</li>
+      <li>Text Mining for Marketing</li>
+      <li>Marketing Management</li>
+      <li>Third-Party Payment</li>
+      <li>Metaverse Technologies &amp; Business Models</li>
+    </ul>
+    <p class="teach-note">I also supervise undergraduate capstone projects and NSTC undergraduate research projects.</p>
+  </section>
+
+  <section id="service">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>Projects &amp; service</h2>
+    </div>
+    <ul class="notes">
+      <li><div class="row">
+          <span class="date">2025.07–2026.08</span>
+          <span><span class="title">Principal Investigator, Ministry of Labor employment program</span><span class="sum">Digital Marketing and Data Analytics Talent Program</span></span>
+          <span class="series">Industry</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date">Current</span>
+          <span><span class="title">Convener, Internal Audit Group, Chihlee University of Technology</span></span>
+          <span class="series">University</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date">2019–</span>
+          <span><span class="title">Volunteer, PyCon Taiwan</span><span class="sum">Registration, marketing and program teams; social-media ad campaigns</span></span>
+          <span class="series">Community</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date"></span>
+          <span><span class="title">Organizing support, COSCUP</span></span>
+          <span class="series">Community</span>
+        </div></li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>Experience</h2>
+    </div>
+    <ul class="notes">
+      <li><div class="row">
+          <span class="date">2023.08–</span>
+          <span><span class="title">Assistant Professor, Dept. of Information Management, Chihlee University of Technology</span></span>
+          <span class="series">Current</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date">2019.08–2023.07</span>
+          <span><span class="title">Assistant Professor, Dept. of Marketing Management, Takming University of Science and Technology</span></span>
+          <span class="series">Faculty</span>
+        </div></li>
+      <li><div class="row">
+          <span class="date">2018.12–2019.07</span>
+          <span><span class="title">Postdoctoral Researcher (MOST project), Dept. of Chemistry, National Taiwan University</span></span>
+          <span class="series">Research</span>
+        </div></li>
+    </ul>
+    <p class="plain">Industry: special assistant to a startup CEO; research manager and senior researcher at a brand consultancy; research editor, DIGITIMES enterprise IT weekly; project assistant at the Institute of Information Science and the Computing Center, Academia Sinica; newsletter marketing planner.</p>
+  </section>
+
+  <section id="education">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2>Education</h2>
+    </div>
+    <ul class="facts">
+      <li><span class="k">PhD</span><span class="v">Shih Hsin University</span><span class="s">Communication</span></li>
+      <li><span class="k">MA</span><span class="v">Yuan Ze University</span><span class="s">Information Communication</span></li>
+      <li><span class="k">BA</span><span class="v">National Chengchi University</span><span class="s">Journalism</span></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head">
+      <span class="sec-num">07</span>
+      <h2>Contact</h2>
+    </div>
+    <div class="contact three">
+      <a class="card" href="mailto:tumi729@gmail.com">
+        <span class="plat">EMAIL</span>
+        <span class="handle">tumi729@gmail.com</span>
+        <span class="desc">Talks, industry collaboration, research exchange.</span>
+      </a>
+      <a class="card" href="https://www.linkedin.com/in/tumi729" target="_blank" rel="noopener">
+        <span class="plat">LINKEDIN</span>
+        <span class="handle">in/tumi729</span>
+        <span class="desc">Full background.</span>
+      </a>
+      <a class="card" href="https://www.threads.com/@tumiobserves" target="_blank" rel="noopener">
+        <span class="plat">WRITING (中文)</span>
+        <span class="handle">傳播腦的數位筆記</span>
+        <span class="desc">Notes taking apart digital trends, marketing and AI tools.</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Ming-Yi Tu</span>
+    <a href="index.html" hreflang="zh-Hant">中文版 →</a>
+  </footer>
+
+</div>
+</body>
+</html>
